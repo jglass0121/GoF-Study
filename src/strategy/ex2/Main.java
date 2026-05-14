@@ -13,6 +13,6 @@ public class Main {
                 new SimpleReplacementCompression()
         );
 
-        System.out.println("Simple Replacement : "+compressor.compress(datas));
+        System.out.println("Simple Replacement : "+compressor.compress(data));
     }
 }
