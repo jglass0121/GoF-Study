@@ -1,4 +1,4 @@
-package Proxy.ex1;
+package proxy.ex1;
 
 public class RealImage implements Image{
     private String fileName;

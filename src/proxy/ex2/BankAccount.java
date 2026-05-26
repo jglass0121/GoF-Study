@@ -1,4 +1,4 @@
-package Proxy.ex2;
+package proxy.ex2;
 
 public interface BankAccount {
     void withdraw(double amount);

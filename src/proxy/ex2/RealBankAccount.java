@@ -1,4 +1,4 @@
-package Proxy.ex2;
+package proxy.ex2;
 
 public class RealBankAccount implements BankAccount{
     private double balance;

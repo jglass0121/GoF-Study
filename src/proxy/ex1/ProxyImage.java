@@ -1,4 +1,4 @@
-package Proxy.ex1;
+package proxy.ex1;
 
 // 대리인
 public class ProxyImage implements Image{
